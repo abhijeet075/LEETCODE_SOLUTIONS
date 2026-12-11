@@ -260,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3443-maximum-manhattan-distance-after-k-changes](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/3443-maximum-manhattan-distance-after-k-changes) |
 | [3498-reverse-degree-of-a-string](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/3498-reverse-degree-of-a-string) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
+| [3983-subsequence-after-one-replacement](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/3983-subsequence-after-one-replacement) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -348,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3983-subsequence-after-one-replacement](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/3983-subsequence-after-one-replacement) |
 ## Binary Lifting
 |  |
 | ------- |
