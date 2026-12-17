@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0300-longest-increasing-subsequence) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0494-target-sum](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0494-target-sum) |
 | [0528-random-pick-with-weight](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0528-random-pick-with-weight) |
 | [0835-image-overlap](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0835-image-overlap) |
 | [1140-stone-game-ii](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/1140-stone-game-ii) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0115-distinct-subsequences) |
 | [0300-longest-increasing-subsequence](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0300-longest-increasing-subsequence) |
+| [0494-target-sum](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0494-target-sum) |
 | [0678-valid-parenthesis-string](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0678-valid-parenthesis-string) |
 | [0940-distinct-subsequences-ii](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0940-distinct-subsequences-ii) |
 | [1140-stone-game-ii](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/1140-stone-game-ii) |
@@ -316,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0046-permutations) |
 | [0113-path-sum-ii](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0113-path-sum-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0301-remove-invalid-parentheses) |
+| [0494-target-sum](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0494-target-sum) |
 | [1096-brace-expansion-ii](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/1096-brace-expansion-ii) |
 ## Database
 |  |
@@ -452,4 +455,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
