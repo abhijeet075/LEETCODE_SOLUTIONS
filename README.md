@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0027-remove-element](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0027-remove-element) |
 | [0046-permutations](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0051-n-queens) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0300-longest-increasing-subsequence) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -318,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0022-generate-parentheses) |
 | [0046-permutations](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0051-n-queens) |
 | [0113-path-sum-ii](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0113-path-sum-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0301-remove-invalid-parentheses) |
 | [0494-target-sum](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0494-target-sum) |
@@ -467,4 +469,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0494-target-sum](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0494-target-sum) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
