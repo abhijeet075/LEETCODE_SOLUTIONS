@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0051-n-queens) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0275-h-index-ii](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0275-h-index-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0300-longest-increasing-subsequence) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0494-target-sum](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0494-target-sum) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0275-h-index-ii](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0275-h-index-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0300-longest-increasing-subsequence) |
 | [0374-guess-number-higher-or-lower](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0374-guess-number-higher-or-lower) |
 | [0441-arranging-coins](https://github.com/abhijeet075/LEETCODE_SOLUTIONS/tree/master/0441-arranging-coins) |
